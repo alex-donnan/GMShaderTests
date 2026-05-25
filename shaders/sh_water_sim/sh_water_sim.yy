@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sh_water_sim",
+  "name":"sh_water_sim",
+  "parent":{
+    "name":"shaders",
+    "path":"folders/WaterSim/shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

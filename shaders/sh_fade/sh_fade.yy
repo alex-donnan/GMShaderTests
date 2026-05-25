@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sh_fade",
+  "name":"sh_fade",
+  "parent":{
+    "name":"shaders",
+    "path":"folders/ParticleFade/shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

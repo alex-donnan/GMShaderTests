@@ -1,0 +1,21 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Helpers","order":2,"path":"folders/Helpers.yy",},
+    {"name":"ParticleFade","order":1,"path":"folders/ParticleFade.yy",},
+    {"name":"objects","order":9,"path":"folders/ParticleFade/objects.yy",},
+    {"name":"shaders","order":7,"path":"folders/ParticleFade/shaders.yy",},
+    {"name":"sprites","order":8,"path":"folders/ParticleFade/sprites.yy",},
+    {"name":"WaterSim","order":3,"path":"folders/WaterSim.yy",},
+    {"name":"objects","order":1,"path":"folders/WaterSim/objects.yy",},
+    {"name":"shaders","order":2,"path":"folders/WaterSim/shaders.yy",},
+    {"name":"sprites","order":3,"path":"folders/WaterSim/sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"rm_fade","order":6,"path":"rooms/rm_fade/rm_fade.yy",},
+    {"name":"rm_water_sim","order":4,"path":"rooms/rm_water_sim/rm_water_sim.yy",},
+    {"name":"sh_water_draw","order":1,"path":"shaders/sh_water_draw/sh_water_draw.yy",},
+    {"name":"sp_fade_2","order":1,"path":"sprites/sp_fade_2/sp_fade_2.yy",},
+    {"name":"sp_fade_3","order":2,"path":"sprites/sp_fade_3/sp_fade_3.yy",},
+    {"name":"sp_fade_4","order":3,"path":"sprites/sp_fade_4/sp_fade_4.yy",},
+  ],
+}
